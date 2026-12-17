@@ -1,0 +1,20 @@
+/* Regex must be shown exactly as typed: no ligatures (=>, <=, != …) */
+code, pre, kbd, samp, input, textarea, .slidev-code, .font-mono {
+  font-variant-ligatures: none !important;
+  font-feature-settings: "liga" 0, "calt" 0 !important;
+}
+
+/* Compact tables so dense slides fit */
+.slidev-layout table {
+  font-size: 0.9em;
+}
+.slidev-layout th,
+.slidev-layout td {
+  padding-top: 0.2rem !important;
+  padding-bottom: 0.2rem !important;
+}
+
+.slidev-layout pre {
+  margin-top: 0.4rem !important;
+  margin-bottom: 0.4rem !important;
+}
